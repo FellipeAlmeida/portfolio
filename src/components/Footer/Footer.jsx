@@ -22,9 +22,10 @@ export default function Footer() {
               sobre tecnologia.
             </p>
           </div>
-
           <a
-            href="mailto:almeidafellipe237@gmail.com"
+            href="https://wa.me/5585991469721?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site."
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 px-5 py-3 text-xs transition-opacity duration-200"
             style={{
               background: 'var(--accent)',
@@ -37,7 +38,7 @@ export default function Footer() {
             onMouseEnter={e => (e.currentTarget.style.opacity = '0.85')}
             onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
           >
-            ✉ almeidafellipe237@gmail.com ↗
+            Entrar em contato ↗
           </a>
         </div>
 

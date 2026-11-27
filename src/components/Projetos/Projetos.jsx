@@ -7,7 +7,7 @@ const PROJETOS = [
     name: 'Fernanda',
     description:
       'Chatbot/IA educadora sobre educação fiscal, o intuito é ensinar através de conversas e fontes confiáveis.',
-    techs: ['React', 'Python', 'FastApi', 'Node.js', 'PostgreSQL'],
+    techs: ['React', 'Python', 'FastApi', 'Node.js', 'PostgreSQL', 'Docker'],
     github: 'https://github.com/FellipeAlmeida/Fernanda',
   },
   {
@@ -16,7 +16,7 @@ const PROJETOS = [
     name: 'StockFlow',
     description:
       'API REST para controle de estoque, com foco no backend em node.js e express.',
-    techs: ['Python', 'FastAPI', 'Redis', 'Docker'],
+    techs: ['Python', 'FastAPI', 'Docker'],
     github: 'https://github.com/FellipeAlmeida/Express-API',
     demo: null,
   },
@@ -26,8 +26,17 @@ const PROJETOS = [
     name: 'Sistema de Gestão Financeira',
     description:
       'Dashboard de finanças pessoais com gráficos interativos, categorização de gastos e despesas',
-    techs: ['Javascript', 'Python', 'Chart.js', 'FastApi'],
+    techs: ['Javascript', 'Python', 'Chart.js', 'FastApi', 'Docker'],
     github: 'https://github.com/FellipeAlmeida/Sistema-de-Gest-o-Financeira',
+  },
+  {
+    num: '04',
+    year: '2026',
+    name: 'GameTrack',
+    description:
+      'Sistema simples para avaliação de jogos',
+    techs: ['Javascript', 'Python', 'Express', 'Docker'],
+    github: 'https://github.com/FellipeAlmeida/gametrack-backend',
   },
 ]
 
